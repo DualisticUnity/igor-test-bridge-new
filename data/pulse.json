@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-04-05T10:08:27.039Z",
+  "generatedAt": "2026-04-05T10:09:28.576Z",
   "schemaVersion": "1.0",
   "sourceBridge": "/data/.openclaw/workspace-alfred/ai-trading/data/realtime/sherlock-live-bridge-v1.json",
   "sourceReads": "/data/.openclaw/workspace-alfred/ai-trading/data/realtime/sherlock-live-read-v1.json",
@@ -7,13 +7,13 @@
   "windowMinutes": 60,
   "marketPulse": {
     "pairCount": 7,
-    "avgRet1mPct": -0.0001913514653236906,
-    "avgRet5mPct": 0.032374824227015306,
-    "avgRet15mPct": -0.0028486918443323566,
-    "avgNetMovePct60m": 0.06434283643075142,
+    "avgRet1mPct": -0.013286439895123157,
+    "avgRet5mPct": -0.01203501339097476,
+    "avgRet15mPct": -0.007196245215901342,
+    "avgNetMovePct60m": 0.047611818817099624,
     "approvedCount": 2,
-    "consideringCount": 1,
-    "watchCount": 1,
+    "consideringCount": 0,
+    "watchCount": 2,
     "deniedCount": 3
   },
   "lanes": [
@@ -21,40 +21,30 @@
       "pair": "ETH/USD",
       "launcherId": "ETH",
       "launchRole": "anchor",
-      "latestTs": "2026-04-05T10:06:00.000Z",
+      "latestTs": "2026-04-05T10:08:00.000Z",
       "freshness": "fresh",
-      "ageMinutes": 0.8259333333333333,
+      "ageMinutes": 0.8355,
       "direction": "up",
       "compressionState": "compressed",
       "read": "aligned_long",
-      "confidence": 0.943,
-      "decision": "approved",
+      "confidence": 0.8717,
+      "decision": "watch",
       "reason": "live_release_and_recent_window_align_upward",
       "returns": {
-        "ret1mPct": 0.03816700511340976,
-        "ret5mPct": 0.03767750017125149,
-        "ret15mPct": -0.052798568572132165,
-        "netMovePct60m": 0.26237322714166567,
-        "rangePct60m": 0.31779193455840904
+        "ret1mPct": 0.0048916260254161514,
+        "ret5mPct": 0.032783035024031015,
+        "ret15mPct": -0.053776319841991604,
+        "netMovePct60m": 0.23681346159503125,
+        "rangePct60m": 0.30647771294072257
       },
       "latest": {
-        "open": 2044.43,
-        "high": 2044.43,
-        "low": 2044.43,
-        "close": 2044.43,
-        "volume": 0.00282608
+        "open": 2044.42,
+        "high": 2044.42,
+        "low": 2044.41,
+        "close": 2044.41,
+        "volume": 1.42903
       },
       "bars": [
-        {
-          "ts": "2026-04-05T09:47:00.000Z",
-          "close": 2044.97,
-          "volume": 0.19645944
-        },
-        {
-          "ts": "2026-04-05T09:48:00.000Z",
-          "close": 2044.96,
-          "volume": 0.49994853
-        },
         {
           "ts": "2026-04-05T09:49:00.000Z",
           "close": 2044.97,
@@ -142,8 +132,18 @@
         },
         {
           "ts": "2026-04-05T10:06:00.000Z",
-          "close": 2044.43,
-          "volume": 0.00282608
+          "close": 2044.32,
+          "volume": 0.01060945
+        },
+        {
+          "ts": "2026-04-05T10:07:00.000Z",
+          "close": 2044.31,
+          "volume": 0.00988422
+        },
+        {
+          "ts": "2026-04-05T10:08:00.000Z",
+          "close": 2044.41,
+          "volume": 1.42903
         }
       ]
     },
@@ -151,40 +151,30 @@
       "pair": "SOL/USD",
       "launcherId": "SOL",
       "launchRole": "core_live",
-      "latestTs": "2026-04-05T10:06:00.000Z",
+      "latestTs": "2026-04-05T10:08:00.000Z",
       "freshness": "fresh",
-      "ageMinutes": 0.8259833333333333,
+      "ageMinutes": 0.83555,
       "direction": "up",
       "compressionState": "compressed",
       "read": "aligned_long",
-      "confidence": 0.98,
+      "confidence": 0.9508,
       "decision": "approved",
       "reason": "live_release_and_recent_window_align_upward",
       "returns": {
-        "ret1mPct": 0.0250469630557415,
-        "ret5mPct": 0.06264094211978488,
-        "ret15mPct": 0.0375751503006061,
-        "netMovePct60m": 0.17559262510975504,
+        "ret1mPct": 0,
+        "ret5mPct": 0.037570444583590046,
+        "ret15mPct": 0.05010020040079333,
+        "netMovePct60m": 0.18813495547471693,
         "rangePct60m": 0.30135610246107003
       },
       "latest": {
-        "open": 79.86,
+        "open": 79.88,
         "high": 79.88,
-        "low": 79.85,
-        "close": 79.87,
-        "volume": 1.18374567
+        "low": 79.87,
+        "close": 79.88,
+        "volume": 0.1173
       },
       "bars": [
-        {
-          "ts": "2026-04-05T09:47:00.000Z",
-          "close": 79.82,
-          "volume": 19.8164026
-        },
-        {
-          "ts": "2026-04-05T09:48:00.000Z",
-          "close": 79.83,
-          "volume": 0.32617758
-        },
         {
           "ts": "2026-04-05T09:49:00.000Z",
           "close": 79.83,
@@ -272,8 +262,18 @@
         },
         {
           "ts": "2026-04-05T10:06:00.000Z",
-          "close": 79.87,
-          "volume": 1.18374567
+          "close": 79.88,
+          "volume": 1.44492323
+        },
+        {
+          "ts": "2026-04-05T10:07:00.000Z",
+          "close": 79.88,
+          "volume": 0.01816
+        },
+        {
+          "ts": "2026-04-05T10:08:00.000Z",
+          "close": 79.88,
+          "volume": 0.1173
         }
       ]
     },
@@ -281,40 +281,30 @@
       "pair": "ADA/USD",
       "launcherId": "ADA",
       "launchRole": "core_live",
-      "latestTs": "2026-04-05T10:06:00.000Z",
+      "latestTs": "2026-04-05T10:08:00.000Z",
       "freshness": "fresh",
-      "ageMinutes": 0.82615,
-      "direction": "up",
+      "ageMinutes": 0.83565,
+      "direction": "down",
       "compressionState": "compressed",
-      "read": "tentative_long",
-      "confidence": 0.6501,
+      "read": "tentative_short",
+      "confidence": 0.98,
       "decision": "denied",
-      "reason": "live_upward_release_with_partial_context_support",
+      "reason": "live_downward_release_with_partial_context_support",
       "returns": {
-        "ret1mPct": 0.012795694042555539,
-        "ret5mPct": 0.0041272854843343865,
-        "ret15mPct": -0.06475375014951545,
-        "netMovePct60m": 0.03467978993956233,
+        "ret1mPct": -0.08251812304277406,
+        "ret5mPct": -0.09570838644736845,
+        "ret15mPct": -0.08828929182911338,
+        "netMovePct60m": -0.018578458896190142,
         "rangePct60m": 0.27191880454906503
       },
       "latest": {
-        "open": 0.2423,
-        "high": 0.2423,
-        "low": 0.2423,
-        "close": 0.2423,
-        "volume": 43177.25891489
+        "open": 0.242191,
+        "high": 0.242191,
+        "low": 0.242171,
+        "close": 0.242171,
+        "volume": 1224.23899054
       },
       "bars": [
-        {
-          "ts": "2026-04-05T09:47:00.000Z",
-          "close": 0.242425,
-          "volume": 0
-        },
-        {
-          "ts": "2026-04-05T09:48:00.000Z",
-          "close": 0.242425,
-          "volume": 0
-        },
         {
           "ts": "2026-04-05T09:49:00.000Z",
           "close": 0.242425,
@@ -404,6 +394,16 @@
           "ts": "2026-04-05T10:06:00.000Z",
           "close": 0.2423,
           "volume": 43177.25891489
+        },
+        {
+          "ts": "2026-04-05T10:07:00.000Z",
+          "close": 0.242371,
+          "volume": 88.58926725
+        },
+        {
+          "ts": "2026-04-05T10:08:00.000Z",
+          "close": 0.242171,
+          "volume": 1224.23899054
         }
       ]
     },
@@ -411,18 +411,18 @@
       "pair": "LINK/USD",
       "launcherId": "LINK",
       "launchRole": "core_live",
-      "latestTs": "2026-04-05T10:06:00.000Z",
+      "latestTs": "2026-04-05T10:08:00.000Z",
       "freshness": "fresh",
-      "ageMinutes": 0.8260333333333333,
+      "ageMinutes": 0.8356,
       "direction": "up",
       "compressionState": "compressed",
       "read": "tentative_long",
-      "confidence": 0.8185,
+      "confidence": 0.7188,
       "decision": "denied",
       "reason": "live_upward_release_with_partial_context_support",
       "returns": {
-        "ret1mPct": 0.02268748457778802,
-        "ret5mPct": 0.0589620572142735,
+        "ret1mPct": 0,
+        "ret5mPct": 0.02268748457778802,
         "ret15mPct": -0.029338127175515538,
         "netMovePct60m": 0.04456609467664574,
         "rangePct60m": 0.19665222989582176
@@ -432,19 +432,9 @@
         "high": 8.55291,
         "low": 8.55291,
         "close": 8.55291,
-        "volume": 1.17380608
+        "volume": 0
       },
       "bars": [
-        {
-          "ts": "2026-04-05T09:47:00.000Z",
-          "close": 8.55775,
-          "volume": 0
-        },
-        {
-          "ts": "2026-04-05T09:48:00.000Z",
-          "close": 8.55775,
-          "volume": 0
-        },
         {
           "ts": "2026-04-05T09:49:00.000Z",
           "close": 8.55542,
@@ -534,6 +524,16 @@
           "ts": "2026-04-05T10:06:00.000Z",
           "close": 8.55291,
           "volume": 1.17380608
+        },
+        {
+          "ts": "2026-04-05T10:07:00.000Z",
+          "close": 8.55291,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T10:08:00.000Z",
+          "close": 8.55291,
+          "volume": 0
         }
       ]
     },
@@ -541,40 +541,30 @@
       "pair": "DOT/USD",
       "launcherId": "DOT",
       "launchRole": "core_live",
-      "latestTs": "2026-04-05T10:06:00.000Z",
+      "latestTs": "2026-04-05T10:08:00.000Z",
       "freshness": "fresh",
-      "ageMinutes": 0.8262166666666667,
+      "ageMinutes": 0.8357333333333333,
       "direction": "up",
       "compressionState": "compressed",
       "read": "tentative_long",
-      "confidence": 0.98,
+      "confidence": 0.972,
       "decision": "denied",
       "reason": "live_upward_release_with_partial_context_support",
       "returns": {
-        "ret1mPct": 0.016289297931249003,
+        "ret1mPct": 0,
         "ret5mPct": 0.016289297931249003,
         "ret15mPct": 0.2448979591836542,
         "netMovePct60m": -0.08136696501221952,
         "rangePct60m": 0.44121251736253253
       },
       "latest": {
-        "open": 1.2286,
-        "high": 1.2293,
+        "open": 1.228,
+        "high": 1.228,
         "low": 1.228,
         "close": 1.228,
-        "volume": 9011.0382691
+        "volume": 0
       },
       "bars": [
-        {
-          "ts": "2026-04-05T09:47:00.000Z",
-          "close": 1.225,
-          "volume": 0
-        },
-        {
-          "ts": "2026-04-05T09:48:00.000Z",
-          "close": 1.225,
-          "volume": 0
-        },
         {
           "ts": "2026-04-05T09:49:00.000Z",
           "close": 1.225,
@@ -664,6 +654,16 @@
           "ts": "2026-04-05T10:06:00.000Z",
           "close": 1.228,
           "volume": 9011.0382691
+        },
+        {
+          "ts": "2026-04-05T10:07:00.000Z",
+          "close": 1.228,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T10:08:00.000Z",
+          "close": 1.228,
+          "volume": 0
         }
       ]
     },
@@ -671,40 +671,30 @@
       "pair": "XRP/USD",
       "launcherId": "XRP",
       "launchRole": "core_live",
-      "latestTs": "2026-04-05T10:06:00.000Z",
+      "latestTs": "2026-04-05T10:08:00.000Z",
       "freshness": "fresh",
-      "ageMinutes": 0.82625,
+      "ageMinutes": 0.8357666666666667,
       "direction": "up",
       "compressionState": "compressed",
       "read": "aligned_long",
-      "confidence": 0.8159,
+      "confidence": 0.6771,
       "decision": "watch",
       "reason": "live_release_and_recent_window_align_upward",
       "returns": {
-        "ret1mPct": -0.0030756218522998147,
-        "ret5mPct": 0.04692668666821387,
-        "ret15mPct": -0.0422732233717138,
-        "netMovePct60m": 0.1278053662855605,
+        "ret1mPct": -0.015378582248504191,
+        "ret5mPct": 0.015383313719596892,
+        "ret15mPct": -0.06071785412342656,
+        "netMovePct60m": 0.07696392700742294,
         "rangePct60m": 0.21712015521779815
       },
       "latest": {
-        "open": 1.30046,
-        "high": 1.30051,
-        "low": 1.30046,
-        "close": 1.30051,
-        "volume": 6.90478
+        "open": 1.30031,
+        "high": 1.30031,
+        "low": 1.30031,
+        "close": 1.30031,
+        "volume": 3.80717
       },
       "bars": [
-        {
-          "ts": "2026-04-05T09:47:00.000Z",
-          "close": 1.30027,
-          "volume": 69.24405372
-        },
-        {
-          "ts": "2026-04-05T09:48:00.000Z",
-          "close": 1.30093,
-          "volume": 100042.30348668
-        },
         {
           "ts": "2026-04-05T09:49:00.000Z",
           "close": 1.30115,
@@ -794,6 +784,16 @@
           "ts": "2026-04-05T10:06:00.000Z",
           "close": 1.30051,
           "volume": 6.90478
+        },
+        {
+          "ts": "2026-04-05T10:07:00.000Z",
+          "close": 1.30051,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T10:08:00.000Z",
+          "close": 1.30031,
+          "volume": 3.80717
         }
       ]
     },
@@ -801,18 +801,18 @@
       "pair": "AVAX/USD",
       "launcherId": "AVAX",
       "launchRole": "core_live",
-      "latestTs": "2026-04-05T10:06:00.000Z",
+      "latestTs": "2026-04-05T10:08:00.000Z",
       "freshness": "fresh",
-      "ageMinutes": 0.8261833333333334,
-      "direction": "flat",
+      "ageMinutes": 0.8356833333333333,
+      "direction": "down",
       "compressionState": "compressed",
-      "read": "observe",
-      "confidence": 0.35,
-      "decision": "considering",
-      "reason": "mixed_or_weak_context",
+      "read": "aligned_short",
+      "confidence": 0.98,
+      "decision": "approved",
+      "reason": "live_release_and_recent_window_align_downward",
       "returns": {
-        "ret1mPct": -0.11325028312570984,
-        "ret5mPct": 0,
+        "ret1mPct": 0,
+        "ret5mPct": -0.11325028312570984,
         "ret15mPct": -0.11325028312570984,
         "netMovePct60m": -0.11325028312570984,
         "rangePct60m": 0.2270147559591429
@@ -822,19 +822,9 @@
         "high": 8.82,
         "low": 8.82,
         "close": 8.82,
-        "volume": 0.94817493
+        "volume": 218.37167274
       },
       "bars": [
-        {
-          "ts": "2026-04-05T09:47:00.000Z",
-          "close": 8.82,
-          "volume": 0
-        },
-        {
-          "ts": "2026-04-05T09:48:00.000Z",
-          "close": 8.82,
-          "volume": 0
-        },
         {
           "ts": "2026-04-05T09:49:00.000Z",
           "close": 8.82,
@@ -924,6 +914,16 @@
           "ts": "2026-04-05T10:06:00.000Z",
           "close": 8.82,
           "volume": 0.94817493
+        },
+        {
+          "ts": "2026-04-05T10:07:00.000Z",
+          "close": 8.82,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T10:08:00.000Z",
+          "close": 8.82,
+          "volume": 218.37167274
         }
       ]
     }
