@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-04-05T09:39:34.682Z",
+  "schemaVersion": "1.0",
+  "stale": false,
+  "environment": "test",
+  "databaseLedger": {
+    "status": "ok",
+    "lastWriteAt": "2026-04-05T05:49:40.830Z",
+    "eventCount24h": 2
+  },
+  "sheetMirror": {
+    "status": "ok",
+    "lastSyncAt": "2026-04-05T09:39:34.769Z",
+    "syncLagSeconds": 2,
+    "sheetId": "1B9MLUwM3jiJahbVrLSFurxNK2M8o67AxYT7dayVIIqE"
+  },
+  "reconciliation": {
+    "status": "ok",
+    "lastCheckedAt": "2026-04-05T09:39:37.155Z",
+    "mismatchCount": 0,
+    "mismatches": []
+  }
+}

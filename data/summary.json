@@ -1,0 +1,312 @@
+{
+  "generatedAt": "2026-04-05T09:39:34.496Z",
+  "schemaVersion": "1.1",
+  "stale": false,
+  "source": "igor_test.dashboard_rollups",
+  "environment": "test",
+  "totals": {
+    "systemValueUsd": 3155.539864,
+    "systemValueCad": 4263.765462,
+    "systemValueBtc": 0.04641866,
+    "systemValueEth": 0.92864621,
+    "realizedPnlUsd": 655.539864,
+    "realizedPnlCad": 885.765465,
+    "realizedPnlBtc": 0.00964316,
+    "realizedPnlEth": 0.19291931,
+    "closedTrades": 10,
+    "wins": 10,
+    "losses": 0,
+    "returnPct": 0
+  },
+  "activity": {
+    "activeTrades": 0,
+    "activeAgents": 0,
+    "valueDeployedUsd": 0,
+    "valueOnHoldUsd": 0,
+    "tradesLastHour": 0,
+    "tradesLast24h": 0
+  },
+  "runtime": {
+    "operatingStart": "2026-03-30T21:00:00.000Z",
+    "latestEventAt": "2026-04-05T02:20:00.000Z",
+    "operatingMs": 477574495,
+    "operatingHours": 132.65958194444445,
+    "operatingDays": 5.527482581018519,
+    "strategyLabel": "Igor launch — $1000 seed + $1000 buckets + $200 threshold"
+  },
+  "heartbeat": {
+    "lastRuntimeHeartbeat": "2026-04-05T02:35:00.000Z",
+    "staleSeconds": 0
+  },
+  "tradeRates": {
+    "totalTrades": 10,
+    "avgTradesPerHour": 0.07538090994578761,
+    "avgTradesPerDay": 1.8091418386989029,
+    "tradesLastHour": 0,
+    "tradesLast24h": 0,
+    "flowTrades": 5,
+    "hoarderTrades": 5,
+    "avgTradeSizeUsd": 1000,
+    "avgClosedTradeSizeUsd": 1000,
+    "avgOpenTradeSizeUsd": 0
+  },
+  "funnel": {
+    "found": 0,
+    "passed": 0,
+    "taken": 0,
+    "blocked": 5,
+    "denied": 5,
+    "expired": 0,
+    "open": 0,
+    "closed": 0,
+    "wins": 0,
+    "losses": 0,
+    "passRatePct": 0,
+    "takeRatePct": 0,
+    "successRatePct": 0
+  },
+  "portfolio": {
+    "holdings": [
+      {
+        "asset": "SOL",
+        "bucketClass": "launcher_total",
+        "quantity": 1,
+        "valueUsd": 632.136368,
+        "valueBtc": 0.00929886,
+        "valueEth": 0.18603189,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 500,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "USD",
+        "bucketClass": "launcher_total",
+        "quantity": 1,
+        "valueUsd": 632.136368,
+        "valueBtc": 0.00929886,
+        "valueEth": 0.18603189,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 500,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "XRP",
+        "bucketClass": "launcher_total",
+        "quantity": 1,
+        "valueUsd": 632.136368,
+        "valueBtc": 0.00929886,
+        "valueEth": 0.18603189,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 500,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "DOT",
+        "bucketClass": "launcher_total",
+        "quantity": 1,
+        "valueUsd": 629.56538,
+        "valueBtc": 0.00926104,
+        "valueEth": 0.18527527,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 500,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "ETH",
+        "bucketClass": "launcher_total",
+        "quantity": 1,
+        "valueUsd": 629.56538,
+        "valueBtc": 0.00926104,
+        "valueEth": 0.18527527,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 500,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "ADA",
+        "bucketClass": "finished_portfolio",
+        "quantity": 1,
+        "valueUsd": 76.94,
+        "valueBtc": 0.0011318,
+        "valueEth": 0.02264273,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 0,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "SOL",
+        "bucketClass": "finished_portfolio",
+        "quantity": 1,
+        "valueUsd": 35.21,
+        "valueBtc": 0.00051795,
+        "valueEth": 0.01036198,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 0,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "ETH",
+        "bucketClass": "finished_portfolio",
+        "quantity": 1,
+        "valueUsd": 27.45,
+        "valueBtc": 0.0004038,
+        "valueEth": 0.00807828,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 0,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "LINK",
+        "bucketClass": "finished_portfolio",
+        "quantity": 1,
+        "valueUsd": 24.06,
+        "valueBtc": 0.00035393,
+        "valueEth": 0.00708064,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 0,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "DOT",
+        "bucketClass": "finished_portfolio",
+        "quantity": 1,
+        "valueUsd": 21.43,
+        "valueBtc": 0.00031524,
+        "valueEth": 0.00630665,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 0,
+        "deployedValueUsd": 0
+      },
+      {
+        "asset": "XRP",
+        "bucketClass": "finished_portfolio",
+        "quantity": 1,
+        "valueUsd": 2.2,
+        "valueBtc": 0.00003236,
+        "valueEth": 0.00064744,
+        "retainedValueUsd": 0,
+        "tradableValueUsd": 0,
+        "deployedValueUsd": 0
+      }
+    ],
+    "launcherBreakdown": [
+      {
+        "launcherId": "DOT",
+        "homeValueUsd": 629.56538,
+        "gainUsd": 129.56538,
+        "flowTrades": 1,
+        "hoarderTrades": 1,
+        "activeTrades": 0,
+        "blocked": 1,
+        "denied": 1,
+        "deployedCapitalUsd": 0,
+        "idleCapitalUsd": 629.56538,
+        "availableCapitalUsd": 629.56538,
+        "residueCreatedUsd": 0
+      },
+      {
+        "launcherId": "ETH",
+        "homeValueUsd": 629.56538,
+        "gainUsd": 129.56538,
+        "flowTrades": 1,
+        "hoarderTrades": 1,
+        "activeTrades": 0,
+        "blocked": 0,
+        "denied": 0,
+        "deployedCapitalUsd": 0,
+        "idleCapitalUsd": 629.56538,
+        "availableCapitalUsd": 629.56538,
+        "residueCreatedUsd": 0
+      },
+      {
+        "launcherId": "SOL",
+        "homeValueUsd": 632.136368,
+        "gainUsd": 132.136368,
+        "flowTrades": 1,
+        "hoarderTrades": 1,
+        "activeTrades": 0,
+        "blocked": 0,
+        "denied": 0,
+        "deployedCapitalUsd": 0,
+        "idleCapitalUsd": 632.136368,
+        "availableCapitalUsd": 632.136368,
+        "residueCreatedUsd": 0
+      },
+      {
+        "launcherId": "USD",
+        "homeValueUsd": 632.136368,
+        "gainUsd": 132.136368,
+        "flowTrades": 1,
+        "hoarderTrades": 1,
+        "activeTrades": 0,
+        "blocked": 0,
+        "denied": 0,
+        "deployedCapitalUsd": 0,
+        "idleCapitalUsd": 632.136368,
+        "availableCapitalUsd": 632.136368,
+        "residueCreatedUsd": 0
+      },
+      {
+        "launcherId": "XRP",
+        "homeValueUsd": 632.136368,
+        "gainUsd": 132.136368,
+        "flowTrades": 1,
+        "hoarderTrades": 1,
+        "activeTrades": 0,
+        "blocked": 0,
+        "denied": 0,
+        "deployedCapitalUsd": 0,
+        "idleCapitalUsd": 632.136368,
+        "availableCapitalUsd": 632.136368,
+        "residueCreatedUsd": 0
+      },
+      {
+        "launcherId": null,
+        "homeValueUsd": 187.29,
+        "gainUsd": 0,
+        "flowTrades": 0,
+        "hoarderTrades": 0,
+        "activeTrades": 0,
+        "blocked": 0,
+        "denied": 0,
+        "deployedCapitalUsd": 0,
+        "idleCapitalUsd": 187.29,
+        "availableCapitalUsd": 187.29,
+        "residueCreatedUsd": 0
+      }
+    ]
+  },
+  "recentPerformance": [
+    {
+      "bucketStart": "2026-04-05T00:00:00.000Z",
+      "trades": 10,
+      "wins": 10,
+      "losses": 0,
+      "realizedUsd": 655.539864
+    }
+  ],
+  "alerts": [
+    {
+      "alertId": "6128c1fe-8d90-4ca3-a9d4-4267682168a3",
+      "raisedAt": "2026-04-05T02:30:00.000Z",
+      "alertType": "historical_test_mode",
+      "severity": "info",
+      "status": "open",
+      "title": "Historical-start test mode",
+      "message": "Igor test is currently rendering a settled benchmark state from the known minute-history window.",
+      "scopeType": "runtime",
+      "scopeId": "igor_test"
+    },
+    {
+      "alertId": "01d1b597-f660-4101-ac24-67df321f2bf6",
+      "raisedAt": "2026-04-05T02:15:00.000Z",
+      "alertType": "sheet_sync_pending",
+      "severity": "info",
+      "status": "open",
+      "title": "Sheet sync not wired yet",
+      "message": "Google Sheet sync is structurally ready but not yet automated.",
+      "scopeType": "sheet",
+      "scopeId": "igor_test"
+    }
+  ]
+}

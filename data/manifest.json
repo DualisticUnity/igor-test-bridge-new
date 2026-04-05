@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-04-05T09:39:34.337Z",
+  "environment": "test",
+  "files": [
+    {
+      "file": "summary.json",
+      "script": "export-igor-summary.mjs",
+      "path": "/data/.openclaw/workspace-alfred/ai-trading/data/igor-bridge/test/summary.json"
+    },
+    {
+      "file": "active-trades.json",
+      "script": "export-igor-active-trades.mjs",
+      "path": "/data/.openclaw/workspace-alfred/ai-trading/data/igor-bridge/test/active-trades.json"
+    },
+    {
+      "file": "ledger-status.json",
+      "script": "export-igor-ledger-status.mjs",
+      "path": "/data/.openclaw/workspace-alfred/ai-trading/data/igor-bridge/test/ledger-status.json"
+    },
+    {
+      "file": "pulse.json",
+      "script": "export-igor-pulse.mjs",
+      "path": "/data/.openclaw/workspace-alfred/ai-trading/data/igor-bridge/test/pulse.json"
+    }
+  ]
+}

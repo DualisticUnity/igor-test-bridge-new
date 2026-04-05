@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-04-05T09:39:34.584Z",
+  "schemaVersion": "1.0",
+  "stale": false,
+  "environment": "test",
+  "totals": {
+    "activeTrades": 0,
+    "valueDeployedUsd": 0,
+    "unrealizedPnlUsd": 0
+  },
+  "rows": []
+}

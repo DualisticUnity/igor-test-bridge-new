@@ -1,0 +1,1263 @@
+{
+  "generatedAt": "2026-04-05T09:39:34.722Z",
+  "schemaVersion": "1.0",
+  "sourceBridge": "/data/.openclaw/workspace-alfred/ai-trading/data/realtime/sherlock-live-bridge-v1.json",
+  "sourceReads": "/data/.openclaw/workspace-alfred/ai-trading/data/realtime/sherlock-live-read-v1.json",
+  "sourceOverlay": "/data/.openclaw/workspace-alfred/ai-trading/data/realtime/sherlock-route-overlay-v2.json",
+  "windowMinutes": 60,
+  "marketPulse": {
+    "pairCount": 7,
+    "avgRet1mPct": 0,
+    "avgRet5mPct": -0.04900932126629914,
+    "avgRet15mPct": -0.0517338862888025,
+    "avgNetMovePct60m": 0.08955014531143288,
+    "approvedCount": 0,
+    "consideringCount": 2,
+    "watchCount": 0,
+    "deniedCount": 5
+  },
+  "lanes": [
+    {
+      "pair": "ETH/USD",
+      "launcherId": "ETH",
+      "launchRole": "anchor",
+      "latestTs": "2026-04-05T09:38:00.000Z",
+      "freshness": "fresh",
+      "ageMinutes": 0.0658,
+      "direction": "flat",
+      "compressionState": "compressed",
+      "read": "observe",
+      "confidence": 0.35,
+      "decision": "considering",
+      "reason": "mixed_or_weak_context",
+      "returns": {
+        "ret1mPct": 0,
+        "ret5mPct": 0,
+        "ret15mPct": 0.03378146817198946,
+        "netMovePct60m": 0.24481905958082528,
+        "rangePct60m": 0.3406971035837092
+      },
+      "latest": {
+        "open": 2043.23,
+        "high": 2043.23,
+        "low": 2043.23,
+        "close": 2043.23,
+        "volume": 0
+      },
+      "bars": [
+        {
+          "ts": "2026-04-05T09:19:00.000Z",
+          "close": 2040.82,
+          "volume": 0.124647
+        },
+        {
+          "ts": "2026-04-05T09:20:00.000Z",
+          "close": 2040.98,
+          "volume": 0.11700496
+        },
+        {
+          "ts": "2026-04-05T09:21:00.000Z",
+          "close": 2041.99,
+          "volume": 0.01547965
+        },
+        {
+          "ts": "2026-04-05T09:22:00.000Z",
+          "close": 2041.99,
+          "volume": 0.57020146
+        },
+        {
+          "ts": "2026-04-05T09:23:00.000Z",
+          "close": 2042.54,
+          "volume": 8.80552403
+        },
+        {
+          "ts": "2026-04-05T09:24:00.000Z",
+          "close": 2043.31,
+          "volume": 48.77675797
+        },
+        {
+          "ts": "2026-04-05T09:25:00.000Z",
+          "close": 2043.94,
+          "volume": 0.02163434
+        },
+        {
+          "ts": "2026-04-05T09:26:00.000Z",
+          "close": 2043.19,
+          "volume": 9.28403428
+        },
+        {
+          "ts": "2026-04-05T09:27:00.000Z",
+          "close": 2043.08,
+          "volume": 1.67122347
+        },
+        {
+          "ts": "2026-04-05T09:28:00.000Z",
+          "close": 2043.08,
+          "volume": 0.02506824
+        },
+        {
+          "ts": "2026-04-05T09:29:00.000Z",
+          "close": 2043.24,
+          "volume": 2.96401353
+        },
+        {
+          "ts": "2026-04-05T09:30:00.000Z",
+          "close": 2043.24,
+          "volume": 0.00204551
+        },
+        {
+          "ts": "2026-04-05T09:31:00.000Z",
+          "close": 2043.24,
+          "volume": 0.1055373
+        },
+        {
+          "ts": "2026-04-05T09:32:00.000Z",
+          "close": 2043.23,
+          "volume": 0.28066898
+        },
+        {
+          "ts": "2026-04-05T09:33:00.000Z",
+          "close": 2043.23,
+          "volume": 8.88147044
+        },
+        {
+          "ts": "2026-04-05T09:34:00.000Z",
+          "close": 2042.8,
+          "volume": 0.37328297
+        },
+        {
+          "ts": "2026-04-05T09:35:00.000Z",
+          "close": 2042.8,
+          "volume": 0.00058917
+        },
+        {
+          "ts": "2026-04-05T09:36:00.000Z",
+          "close": 2042.8,
+          "volume": 0.09967966
+        },
+        {
+          "ts": "2026-04-05T09:37:00.000Z",
+          "close": 2043.23,
+          "volume": 11.12041411
+        },
+        {
+          "ts": "2026-04-05T09:38:00.000Z",
+          "close": 2043.23,
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "pair": "SOL/USD",
+      "launcherId": "SOL",
+      "launchRole": "core_live",
+      "latestTs": "2026-04-05T09:38:00.000Z",
+      "freshness": "fresh",
+      "ageMinutes": 0.06586666666666667,
+      "direction": "down",
+      "compressionState": "compressed",
+      "read": "tentative_short",
+      "confidence": 0.8141,
+      "decision": "denied",
+      "reason": "live_downward_release_with_partial_context_support",
+      "returns": {
+        "ret1mPct": 0,
+        "ret5mPct": -0.037608123354648804,
+        "ret15mPct": -0.0626644942975485,
+        "netMovePct60m": 0.11299435028246929,
+        "rangePct60m": 0.4402515723270328
+      },
+      "latest": {
+        "open": 79.74,
+        "high": 79.74,
+        "low": 79.74,
+        "close": 79.74,
+        "volume": 0
+      },
+      "bars": [
+        {
+          "ts": "2026-04-05T09:19:00.000Z",
+          "close": 79.7,
+          "volume": 20.74238799
+        },
+        {
+          "ts": "2026-04-05T09:20:00.000Z",
+          "close": 79.74,
+          "volume": 54.88280871
+        },
+        {
+          "ts": "2026-04-05T09:21:00.000Z",
+          "close": 79.76,
+          "volume": 24.07717363
+        },
+        {
+          "ts": "2026-04-05T09:22:00.000Z",
+          "close": 79.76,
+          "volume": 22.30147636
+        },
+        {
+          "ts": "2026-04-05T09:23:00.000Z",
+          "close": 79.79,
+          "volume": 6.40247899
+        },
+        {
+          "ts": "2026-04-05T09:24:00.000Z",
+          "close": 79.79,
+          "volume": 40.19148082
+        },
+        {
+          "ts": "2026-04-05T09:25:00.000Z",
+          "close": 79.85,
+          "volume": 20.66232285
+        },
+        {
+          "ts": "2026-04-05T09:26:00.000Z",
+          "close": 79.85,
+          "volume": 0.30012774
+        },
+        {
+          "ts": "2026-04-05T09:27:00.000Z",
+          "close": 79.8,
+          "volume": 30.40979853
+        },
+        {
+          "ts": "2026-04-05T09:28:00.000Z",
+          "close": 79.85,
+          "volume": 182.44888346
+        },
+        {
+          "ts": "2026-04-05T09:29:00.000Z",
+          "close": 79.83,
+          "volume": 304.49335859
+        },
+        {
+          "ts": "2026-04-05T09:30:00.000Z",
+          "close": 79.79,
+          "volume": 43.29793019
+        },
+        {
+          "ts": "2026-04-05T09:31:00.000Z",
+          "close": 79.77,
+          "volume": 20.10043289
+        },
+        {
+          "ts": "2026-04-05T09:32:00.000Z",
+          "close": 79.77,
+          "volume": 22.02043834
+        },
+        {
+          "ts": "2026-04-05T09:33:00.000Z",
+          "close": 79.77,
+          "volume": 0.22188
+        },
+        {
+          "ts": "2026-04-05T09:34:00.000Z",
+          "close": 79.77,
+          "volume": 22.10189596
+        },
+        {
+          "ts": "2026-04-05T09:35:00.000Z",
+          "close": 79.75,
+          "volume": 25.44625462
+        },
+        {
+          "ts": "2026-04-05T09:36:00.000Z",
+          "close": 79.72,
+          "volume": 27.77818331
+        },
+        {
+          "ts": "2026-04-05T09:37:00.000Z",
+          "close": 79.74,
+          "volume": 100.57165089
+        },
+        {
+          "ts": "2026-04-05T09:38:00.000Z",
+          "close": 79.74,
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "pair": "ADA/USD",
+      "launcherId": "ADA",
+      "launchRole": "core_live",
+      "latestTs": "2026-04-05T09:38:00.000Z",
+      "freshness": "fresh",
+      "ageMinutes": 0.066,
+      "direction": "down",
+      "compressionState": "compressed",
+      "read": "tentative_short",
+      "confidence": 0.8345,
+      "decision": "denied",
+      "reason": "live_downward_release_with_partial_context_support",
+      "returns": {
+        "ret1mPct": 0,
+        "ret5mPct": -0.03135287662642261,
+        "ret15mPct": -0.08205339655704691,
+        "netMovePct60m": -0.014441267365616905,
+        "rangePct60m": 0.27191880454906503
+      },
+      "latest": {
+        "open": 0.242326,
+        "high": 0.242326,
+        "low": 0.242326,
+        "close": 0.242326,
+        "volume": 0
+      },
+      "bars": [
+        {
+          "ts": "2026-04-05T09:19:00.000Z",
+          "close": 0.242164,
+          "volume": 41427.77753409
+        },
+        {
+          "ts": "2026-04-05T09:20:00.000Z",
+          "close": 0.242164,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:21:00.000Z",
+          "close": 0.242164,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:22:00.000Z",
+          "close": 0.242164,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:23:00.000Z",
+          "close": 0.242525,
+          "volume": 3818.04343
+        },
+        {
+          "ts": "2026-04-05T09:24:00.000Z",
+          "close": 0.242525,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:25:00.000Z",
+          "close": 0.242595,
+          "volume": 9028.07442059
+        },
+        {
+          "ts": "2026-04-05T09:26:00.000Z",
+          "close": 0.242595,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:27:00.000Z",
+          "close": 0.242459,
+          "volume": 20.62202326
+        },
+        {
+          "ts": "2026-04-05T09:28:00.000Z",
+          "close": 0.242459,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:29:00.000Z",
+          "close": 0.242459,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:30:00.000Z",
+          "close": 0.242452,
+          "volume": 140.56310811
+        },
+        {
+          "ts": "2026-04-05T09:31:00.000Z",
+          "close": 0.242402,
+          "volume": 534.022158
+        },
+        {
+          "ts": "2026-04-05T09:32:00.000Z",
+          "close": 0.242402,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:33:00.000Z",
+          "close": 0.242402,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:34:00.000Z",
+          "close": 0.242402,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:35:00.000Z",
+          "close": 0.242326,
+          "volume": 247.60034004
+        },
+        {
+          "ts": "2026-04-05T09:36:00.000Z",
+          "close": 0.242326,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:37:00.000Z",
+          "close": 0.242326,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:38:00.000Z",
+          "close": 0.242326,
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "pair": "LINK/USD",
+      "launcherId": "LINK",
+      "launchRole": "core_live",
+      "latestTs": "2026-04-05T09:38:00.000Z",
+      "freshness": "fresh",
+      "ageMinutes": 0.06593333333333333,
+      "direction": "down",
+      "compressionState": "compressed",
+      "read": "observe",
+      "confidence": 0.35,
+      "decision": "considering",
+      "reason": "mixed_or_weak_context",
+      "returns": {
+        "ret1mPct": 0,
+        "ret5mPct": -0.012275188687183025,
+        "ret15mPct": -0.02349558142797914,
+        "netMovePct60m": 0.15269767850347726,
+        "rangePct60m": 0.31983554663279623
+      },
+      "latest": {
+        "open": 8.55279,
+        "high": 8.55279,
+        "low": 8.55279,
+        "close": 8.55279,
+        "volume": 0
+      },
+      "bars": [
+        {
+          "ts": "2026-04-05T09:19:00.000Z",
+          "close": 8.54639,
+          "volume": 2.3940051
+        },
+        {
+          "ts": "2026-04-05T09:20:00.000Z",
+          "close": 8.55123,
+          "volume": 1.9306084
+        },
+        {
+          "ts": "2026-04-05T09:21:00.000Z",
+          "close": 8.55123,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:22:00.000Z",
+          "close": 8.55123,
+          "volume": 0.58412708
+        },
+        {
+          "ts": "2026-04-05T09:23:00.000Z",
+          "close": 8.5548,
+          "volume": 41.40050201
+        },
+        {
+          "ts": "2026-04-05T09:24:00.000Z",
+          "close": 8.5548,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:25:00.000Z",
+          "close": 8.5598,
+          "volume": 0.55
+        },
+        {
+          "ts": "2026-04-05T09:26:00.000Z",
+          "close": 8.55716,
+          "volume": 2.891
+        },
+        {
+          "ts": "2026-04-05T09:27:00.000Z",
+          "close": 8.55716,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:28:00.000Z",
+          "close": 8.55829,
+          "volume": 0.57839
+        },
+        {
+          "ts": "2026-04-05T09:29:00.000Z",
+          "close": 8.55829,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:30:00.000Z",
+          "close": 8.55384,
+          "volume": 200.65099793
+        },
+        {
+          "ts": "2026-04-05T09:31:00.000Z",
+          "close": 8.55384,
+          "volume": 0.55
+        },
+        {
+          "ts": "2026-04-05T09:32:00.000Z",
+          "close": 8.55384,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:33:00.000Z",
+          "close": 8.55384,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:34:00.000Z",
+          "close": 8.55384,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:35:00.000Z",
+          "close": 8.54861,
+          "volume": 150.57781436
+        },
+        {
+          "ts": "2026-04-05T09:36:00.000Z",
+          "close": 8.54861,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:37:00.000Z",
+          "close": 8.55279,
+          "volume": 1.14629
+        },
+        {
+          "ts": "2026-04-05T09:38:00.000Z",
+          "close": 8.55279,
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "pair": "DOT/USD",
+      "launcherId": "DOT",
+      "launchRole": "core_live",
+      "latestTs": "2026-04-05T09:38:00.000Z",
+      "freshness": "fresh",
+      "ageMinutes": 0.0661,
+      "direction": "down",
+      "compressionState": "compressed",
+      "read": "tentative_short",
+      "confidence": 0.98,
+      "decision": "denied",
+      "reason": "live_downward_release_with_partial_context_support",
+      "returns": {
+        "ret1mPct": 0,
+        "ret5mPct": -0.12230919765164883,
+        "ret15mPct": -0.08972267536703216,
+        "netMovePct60m": -0.01632519794302345,
+        "rangePct60m": 0.4165645675079821
+      },
+      "latest": {
+        "open": 1.2249,
+        "high": 1.2249,
+        "low": 1.2249,
+        "close": 1.2249,
+        "volume": 0
+      },
+      "bars": [
+        {
+          "ts": "2026-04-05T09:19:00.000Z",
+          "close": 1.2268,
+          "volume": 11.21410057
+        },
+        {
+          "ts": "2026-04-05T09:20:00.000Z",
+          "close": 1.226,
+          "volume": 11.15803006
+        },
+        {
+          "ts": "2026-04-05T09:21:00.000Z",
+          "close": 1.226,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:22:00.000Z",
+          "close": 1.226,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:23:00.000Z",
+          "close": 1.226,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:24:00.000Z",
+          "close": 1.226,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:25:00.000Z",
+          "close": 1.226,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:26:00.000Z",
+          "close": 1.226,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:27:00.000Z",
+          "close": 1.2264,
+          "volume": 29.88882105
+        },
+        {
+          "ts": "2026-04-05T09:28:00.000Z",
+          "close": 1.2264,
+          "volume": 506.3396
+        },
+        {
+          "ts": "2026-04-05T09:29:00.000Z",
+          "close": 1.2264,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:30:00.000Z",
+          "close": 1.2264,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:31:00.000Z",
+          "close": 1.2264,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:32:00.000Z",
+          "close": 1.2264,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:33:00.000Z",
+          "close": 1.2264,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:34:00.000Z",
+          "close": 1.2264,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:35:00.000Z",
+          "close": 1.2249,
+          "volume": 50
+        },
+        {
+          "ts": "2026-04-05T09:36:00.000Z",
+          "close": 1.2249,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:37:00.000Z",
+          "close": 1.2249,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:38:00.000Z",
+          "close": 1.2249,
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "pair": "XRP/USD",
+      "launcherId": "XRP",
+      "launchRole": "core_live",
+      "latestTs": "2026-04-05T09:38:00.000Z",
+      "freshness": "fresh",
+      "ageMinutes": 0.06615,
+      "direction": "down",
+      "compressionState": "compressed",
+      "read": "tentative_short",
+      "confidence": 0.7493,
+      "decision": "denied",
+      "reason": "live_downward_release_with_partial_context_support",
+      "returns": {
+        "ret1mPct": 0,
+        "ret5mPct": -0.026141177736938026,
+        "ret15mPct": -0.024603839736747624,
+        "netMovePct60m": 0.14710639412189863,
+        "rangePct60m": 0.3430492063614343
+      },
+      "latest": {
+        "open": 1.30029,
+        "high": 1.30029,
+        "low": 1.30029,
+        "close": 1.30029,
+        "volume": 0
+      },
+      "bars": [
+        {
+          "ts": "2026-04-05T09:19:00.000Z",
+          "close": 1.29969,
+          "volume": 16.6438072
+        },
+        {
+          "ts": "2026-04-05T09:20:00.000Z",
+          "close": 1.2998,
+          "volume": 50.79428021
+        },
+        {
+          "ts": "2026-04-05T09:21:00.000Z",
+          "close": 1.3003,
+          "volume": 14.35666977
+        },
+        {
+          "ts": "2026-04-05T09:22:00.000Z",
+          "close": 1.30056,
+          "volume": 1007.552493
+        },
+        {
+          "ts": "2026-04-05T09:23:00.000Z",
+          "close": 1.30061,
+          "volume": 2253.28399566
+        },
+        {
+          "ts": "2026-04-05T09:24:00.000Z",
+          "close": 1.30041,
+          "volume": 43.23309466
+        },
+        {
+          "ts": "2026-04-05T09:25:00.000Z",
+          "close": 1.30133,
+          "volume": 101.40719
+        },
+        {
+          "ts": "2026-04-05T09:26:00.000Z",
+          "close": 1.30144,
+          "volume": 215.61654952
+        },
+        {
+          "ts": "2026-04-05T09:27:00.000Z",
+          "close": 1.3013,
+          "volume": 8.80772
+        },
+        {
+          "ts": "2026-04-05T09:28:00.000Z",
+          "close": 1.30136,
+          "volume": 3020.44379
+        },
+        {
+          "ts": "2026-04-05T09:29:00.000Z",
+          "close": 1.30157,
+          "volume": 35.52583454
+        },
+        {
+          "ts": "2026-04-05T09:30:00.000Z",
+          "close": 1.301,
+          "volume": 274.79629272
+        },
+        {
+          "ts": "2026-04-05T09:31:00.000Z",
+          "close": 1.301,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:32:00.000Z",
+          "close": 1.30078,
+          "volume": 126.68525236
+        },
+        {
+          "ts": "2026-04-05T09:33:00.000Z",
+          "close": 1.30063,
+          "volume": 642.17416111
+        },
+        {
+          "ts": "2026-04-05T09:34:00.000Z",
+          "close": 1.30079,
+          "volume": 92.33101996
+        },
+        {
+          "ts": "2026-04-05T09:35:00.000Z",
+          "close": 1.30064,
+          "volume": 38.70062431
+        },
+        {
+          "ts": "2026-04-05T09:36:00.000Z",
+          "close": 1.29971,
+          "volume": 710.21469551
+        },
+        {
+          "ts": "2026-04-05T09:37:00.000Z",
+          "close": 1.30029,
+          "volume": 142.30165523
+        },
+        {
+          "ts": "2026-04-05T09:38:00.000Z",
+          "close": 1.30029,
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "pair": "AVAX/USD",
+      "launcherId": "AVAX",
+      "launchRole": "core_live",
+      "latestTs": "2026-04-05T09:38:00.000Z",
+      "freshness": "fresh",
+      "ageMinutes": 0.06605,
+      "direction": "down",
+      "compressionState": "compressed",
+      "read": "tentative_short",
+      "confidence": 0.98,
+      "decision": "denied",
+      "reason": "live_downward_release_with_partial_context_support",
+      "returns": {
+        "ret1mPct": 0,
+        "ret5mPct": -0.11337868480725266,
+        "ret15mPct": -0.11337868480725266,
+        "netMovePct60m": 0,
+        "rangePct60m": 0.2270147559591429
+      },
+      "latest": {
+        "open": 8.81,
+        "high": 8.81,
+        "low": 8.81,
+        "close": 8.81,
+        "volume": 0
+      },
+      "bars": [
+        {
+          "ts": "2026-04-05T09:19:00.000Z",
+          "close": 8.82,
+          "volume": 2.57646581
+        },
+        {
+          "ts": "2026-04-05T09:20:00.000Z",
+          "close": 8.83,
+          "volume": 2.16995691
+        },
+        {
+          "ts": "2026-04-05T09:21:00.000Z",
+          "close": 8.83,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:22:00.000Z",
+          "close": 8.83,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:23:00.000Z",
+          "close": 8.82,
+          "volume": 40.10989859
+        },
+        {
+          "ts": "2026-04-05T09:24:00.000Z",
+          "close": 8.82,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:25:00.000Z",
+          "close": 8.82,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:26:00.000Z",
+          "close": 8.82,
+          "volume": 8.06381375
+        },
+        {
+          "ts": "2026-04-05T09:27:00.000Z",
+          "close": 8.82,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:28:00.000Z",
+          "close": 8.82,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:29:00.000Z",
+          "close": 8.82,
+          "volume": 3.23008103
+        },
+        {
+          "ts": "2026-04-05T09:30:00.000Z",
+          "close": 8.82,
+          "volume": 1.45184387
+        },
+        {
+          "ts": "2026-04-05T09:31:00.000Z",
+          "close": 8.82,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:32:00.000Z",
+          "close": 8.82,
+          "volume": 3.80672344
+        },
+        {
+          "ts": "2026-04-05T09:33:00.000Z",
+          "close": 8.82,
+          "volume": 0
+        },
+        {
+          "ts": "2026-04-05T09:34:00.000Z",
+          "close": 8.81,
+          "volume": 3.52733577
+        },
+        {
+          "ts": "2026-04-05T09:35:00.000Z",
+          "close": 8.82,
+          "volume": 4.28755283
+        },
+        {
+          "ts": "2026-04-05T09:36:00.000Z",
+          "close": 8.81,
+          "volume": 1.58714903
+        },
+        {
+          "ts": "2026-04-05T09:37:00.000Z",
+          "close": 8.81,
+          "volume": 16.26710763
+        },
+        {
+          "ts": "2026-04-05T09:38:00.000Z",
+          "close": 8.81,
+          "volume": 0
+        }
+      ]
+    }
+  ],
+  "routeOverlay": {
+    "totalCandidates": 532,
+    "executionAuthorizedCandidates": 241,
+    "surveillanceOnlyCandidates": 291,
+    "candidates": [
+      {
+        "source": "USD",
+        "destination": "ADA",
+        "route": [
+          "ADA/USD"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 160,
+        "destinationSignalHitPct": 80.63
+      },
+      {
+        "source": "ADA",
+        "destination": "USD",
+        "route": [
+          "ADA/USD"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "AVAX",
+        "destination": "USD",
+        "route": [
+          "AVAX/USD"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "DOT",
+        "destination": "USD",
+        "route": [
+          "DOT/USD"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "LINK",
+        "destination": "USD",
+        "route": [
+          "LINK/USD"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "SOL",
+        "destination": "USD",
+        "route": [
+          "SOL/USD"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "XRP",
+        "destination": "USD",
+        "route": [
+          "XRP/USD"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "EUR",
+        "destination": "ADA",
+        "route": [
+          "ADA/EUR"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 160,
+        "destinationSignalHitPct": 80.63
+      },
+      {
+        "source": "GBP",
+        "destination": "ADA",
+        "route": [
+          "ADA/GBP"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 160,
+        "destinationSignalHitPct": 80.63
+      },
+      {
+        "source": "GBP",
+        "destination": "LINK",
+        "route": [
+          "LINK/GBP"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 173,
+        "destinationSignalHitPct": 69.94
+      },
+      {
+        "source": "JPY",
+        "destination": "LINK",
+        "route": [
+          "LINK/JPY"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 173,
+        "destinationSignalHitPct": 69.94
+      },
+      {
+        "source": "GBP",
+        "destination": "DOT",
+        "route": [
+          "DOT/GBP"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 95,
+        "destinationSignalHitPct": 73.68
+      },
+      {
+        "source": "JPY",
+        "destination": "DOT",
+        "route": [
+          "DOT/JPY"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 95,
+        "destinationSignalHitPct": 73.68
+      },
+      {
+        "source": "ADA",
+        "destination": "EUR",
+        "route": [
+          "ADA/EUR"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "ADA",
+        "destination": "GBP",
+        "route": [
+          "ADA/GBP"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "AVAX",
+        "destination": "EUR",
+        "route": [
+          "AVAX/EUR"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "DOT",
+        "destination": "EUR",
+        "route": [
+          "DOT/EUR"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "DOT",
+        "destination": "GBP",
+        "route": [
+          "DOT/GBP"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "DOT",
+        "destination": "JPY",
+        "route": [
+          "DOT/JPY"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "LINK",
+        "destination": "EUR",
+        "route": [
+          "LINK/EUR"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "LINK",
+        "destination": "GBP",
+        "route": [
+          "LINK/GBP"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "LINK",
+        "destination": "JPY",
+        "route": [
+          "LINK/JPY"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "SOL",
+        "destination": "EUR",
+        "route": [
+          "SOL/EUR"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "SOL",
+        "destination": "GBP",
+        "route": [
+          "SOL/GBP"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      },
+      {
+        "source": "XRP",
+        "destination": "EUR",
+        "route": [
+          "XRP/EUR"
+        ],
+        "pathLength": 1,
+        "executionAuthorized": true,
+        "surveillanceOnly": false,
+        "preferenceScore": 100,
+        "destinationSignalTrades": 0,
+        "destinationSignalHitPct": 0
+      }
+    ]
+  }
+}
