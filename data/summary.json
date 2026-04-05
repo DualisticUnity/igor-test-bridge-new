@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-04-05T10:04:54.210Z",
+  "generatedAt": "2026-04-05T10:05:56.673Z",
   "schemaVersion": "1.1",
   "stale": false,
   "source": "igor_test.dashboard_rollups",
@@ -29,9 +29,9 @@
   "runtime": {
     "operatingStart": "2026-03-30T21:00:00.000Z",
     "latestEventAt": "2026-04-05T02:20:00.000Z",
-    "operatingMs": 479094210,
-    "operatingHours": 133.081725,
-    "operatingDays": 5.545071875,
+    "operatingMs": 479156673,
+    "operatingHours": 133.09907583333333,
+    "operatingDays": 5.545794826388889,
     "strategyLabel": "Igor launch — $1000 seed + $1000 buckets + $200 threshold"
   },
   "heartbeat": {
@@ -40,8 +40,8 @@
   },
   "tradeRates": {
     "totalTrades": 10,
-    "avgTradesPerHour": 0.07514179726780668,
-    "avgTradesPerDay": 1.8034031344273604,
+    "avgTradesPerHour": 0.07513200176177032,
+    "avgTradesPerDay": 1.8031680422824874,
     "tradesLastHour": 0,
     "tradesLast24h": 0,
     "flowTrades": 5,
