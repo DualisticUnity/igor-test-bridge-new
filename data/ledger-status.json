@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-04-05T10:11:24.395Z",
+  "generatedAt": "2026-04-05T10:12:26.015Z",
   "schemaVersion": "1.0",
   "stale": false,
   "environment": "test",
@@ -10,13 +10,13 @@
   },
   "sheetMirror": {
     "status": "ok",
-    "lastSyncAt": "2026-04-05T10:11:24.493Z",
+    "lastSyncAt": "2026-04-05T10:12:26.099Z",
     "syncLagSeconds": 2,
     "sheetId": "1B9MLUwM3jiJahbVrLSFurxNK2M8o67AxYT7dayVIIqE"
   },
   "reconciliation": {
     "status": "ok",
-    "lastCheckedAt": "2026-04-05T10:11:27.230Z",
+    "lastCheckedAt": "2026-04-05T10:12:28.586Z",
     "mismatchCount": 0,
     "mismatches": []
   }
